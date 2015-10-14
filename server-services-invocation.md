@@ -31,7 +31,7 @@ invitations|POST||Invitation|compose a invitation|Invitation
 invitations|DELETE|{id}||delete an invitation|Outcome
 workspace|GET|||get current workspace|Workspace
 workspace|PUT||Workspace|update workspace|Workspace
-workspace|GET|url||get workspace url|make redirect
+workspace|GET|url||make redirect to workspace|
     
 
 
