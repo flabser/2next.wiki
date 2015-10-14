@@ -4,7 +4,7 @@ session|GET|||get current user|AppUser
 session|GET|avatar||get avatar of current user|Stream
 session|PUT||AppUser|update current user(deactivate)|AppUser
 session|POST||AppUser|authentication and create session|AppUser
-session|DELETE|||destroy current session|url
+session|DELETE|||destroy current session|~~url~~ Outcome
 session|PUT|lang|form data|change lang|Outcome
 session|GET|captions|form data|get application captions|Outcome
 session|POST|signup|form data|signup new user (through verification)|Outcome
