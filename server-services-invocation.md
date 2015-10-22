@@ -8,7 +8,7 @@ session|DELETE|||destroy current session|~~url~~ Outcome
 :soon: session|PUT|lang|form data|change lang|Outcome
 :soon: session|GET|captions|form data|get application captions|Outcome
 session|POST|signup|form data|signup new user (through verification)|Outcome
-:soon: session|POST|verify|form data|verify code and register user|Outcome
+session|POST|verify|form data|verify code and register user|Outcome
 session|POST|resetpassword|form data|reset password|Outcome
 session|GET|roles||get available roles of current application|~~List~~ Outcome
 :soon: session|POST|regapp|form data|registration an application by template|Outcome
