@@ -4,31 +4,31 @@ session|GET|||get current user|AppUser
 session|GET|avatar||get avatar of current user|Stream
 session|PUT||AppUser|update current user(deactivate)|AppUser
 session|POST||AppUser|authentication and create session|AppUser
-session|DELETE|||destroy current session|~~url~~ Outcome
-:soon: session|PUT|lang|form data|change lang|Outcome
-:soon: session|GET|captions|form data|get application captions|Outcome
-session|POST|signup|form data|signup new user (through verification)|Outcome
-session|POST|verify|form data|verify code and register user|Outcome
-session|POST|resetpassword|form data|reset password|Outcome
-session|GET|roles||get available roles of current application|~~List~~ Outcome
-:soon: session|POST|regapp|form data|registration an application by template|Outcome
-:soon: session|POST|unregapp|form data|delete an application|Outcome
-file|POST|upload|form data|upload file into server|~~tempFileName~~ Outcome
+session|DELETE|||destroy current session|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+:soon: session|PUT|lang|form data|change lang|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+:soon: session|GET|captions|form data|get application captions|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+session|POST|signup|form data|signup new user (through verification)|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+session|POST|verify|form data|verify code and register user|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+session|POST|resetpassword|form data|reset password|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+session|GET|roles||get available roles of current application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+:soon: session|POST|regapp|form data|registration an application by template|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+:soon: session|POST|unregapp|form data|delete an application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+file|POST|upload|form data|upload file into server|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: applications|GET|||get available applications list|List\<Application\>
 :soon: applications|GET|{id}||get an application|Application
 :soon: applications|PUT|{id}|Application|update an application|Application
 :soon: applications|POST||Application|compose an application|Application
-:soon: applications|DELETE|||delete an application|Outcome
+:soon: applications|DELETE|||delete an application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: users|GET|||get available users list|List\<AppUser\>
 :soon: users|GET|{id}||get a user|AppUser
 :soon: users|PUT|{id}|AppUser|update a user|AppUser
 :soon: users|POST||AppUser|compose a user|AppUser
-:soon: users|DELETE|{id}||delete a user|Outcome
+:soon: users|DELETE|{id}||delete a user|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: invitations|GET|||get available invitations list|List\<Invitation\>
 :soon: invitations|GET|{id}||get a invitation|Invitation
 invitations|PUT|{id}|Invitation|update an invitation|Invitation
 invitations|POST||Invitation|compose a invitation|Invitation
-:soon: invitations|DELETE|{id}||delete an invitation|Outcome
+:soon: invitations|DELETE|{id}||delete an invitation|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: workspace|GET|||get current workspace|Workspace
 :soon: workspace|PUT||Workspace|update workspace|Workspace
 workspace|GET|url||make redirect to workspace|
