@@ -5,7 +5,7 @@ session|GET|avatar||get avatar of current user|Stream
 session|PUT||AppUser|update current user(deactivate)|AppUser
 session|POST||AppUser|authentication and create session|AppUser
 session|DELETE|||destroy current session|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
-:soon: session|PUT|lang|form data|change lang|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+session|PUT|lang|form data|change lang|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: session|GET|captions|form data|get application captions|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 session|POST|signup|form data|signup new user (through verification)|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 session|POST|verify|form data|verify code and register user|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
