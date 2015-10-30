@@ -2,19 +2,19 @@ AppUser object reflect a user who work with server. it can be authenticated user
 
 Field name|Type|Allowed value|
 ----------|----|-------------|
-login|string|any value|
-name|string|any value|
-email|string|standart email address|
-pwd|string|any value|
-status|enum|UNKNOWN,NOT_VERIFIED, REGISTERED,DELETED,WAITING_FOR_VERIFYCODE, VERIFYCODE_NOT_SENT,WAITING_FIRST_ENTERING,RESET_PASSWORD_NOT_SENT,TEMPORARY|
-error|string|localized error message (if occur)| 
-redirect|string||
-authMode|enum|DIRECT_LOGIN, LOGIN_THROUGH_TOKEN|
-applications|list<Application>|
-attachedFile|Attachment|
-pwd_new|string|any value|
-pwd_repeat|string|any value|
-roles|list<string>
+login|String|any value|
+name|String|any value|
+email|String|standart email address|
+pwd|String|any value|
+status|Enum|UNKNOWN,NOT_VERIFIED, REGISTERED,DELETED,WAITING_FOR_VERIFYCODE, VERIFYCODE_NOT_SENT,WAITING_FIRST_ENTERING,RESET_PASSWORD_NOT_SENT,TEMPORARY|
+error|String|localized error message (if occur)| 
+redirect|String|*reserved*|
+authMode|Enum|DIRECT_LOGIN, LOGIN_THROUGH_TOKEN|
+applications|List\<Application\>|list of available applications|
+attachedFile|Attachment|user's avatar|
+pwd_new|String|any value|
+pwd_repeat|String|any value|
+roles|List\<String\>|list of roles (depend on context)|
 
 
 
