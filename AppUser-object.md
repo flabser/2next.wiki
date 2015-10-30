@@ -1,4 +1,4 @@
-AppUser object reflect a user who work with server. it can be authenticated user or anonymous user
+AppUser object represent a user who work with server. it can be authenticated user or anonymous user
 
 Field name|Type|Allowed value|
 ----------|----|-------------|
