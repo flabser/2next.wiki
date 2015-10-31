@@ -14,10 +14,10 @@ session|GET|roles||get available roles of current application|[Outcome](https://
 :soon: session|POST|regapp|form data|registration an application by template|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: session|POST|unregapp|form data|delete an application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 file|POST|upload|form data|upload file into server|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
-:soon: applications|GET|||get available applications list|List\<Application\>
-:soon: applications|GET|{id}||get an application|Application
-:soon: applications|PUT|{id}|Application|update an application|Application
-:soon: applications|POST||Application|compose an application|Application
+:soon: applications|GET|||get available applications list|List\<[Application](https://github.com/flabser/2next/wiki/Application)\>
+:soon: applications|GET|{id}||get an application|[Application](https://github.com/flabser/2next/wiki/Application)
+:soon: applications|PUT|{id}|Application|update an application|[Application](https://github.com/flabser/2next/wiki/Application)
+:soon: applications|POST||Application|compose an application|[Application](https://github.com/flabser/2next/wiki/Application)
 :soon: applications|DELETE|||delete an application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: users|GET|||get available users list|List\<AppUser\>
 :soon: users|GET|{id}||get a user|AppUser
