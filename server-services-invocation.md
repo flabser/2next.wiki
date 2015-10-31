@@ -1,9 +1,9 @@
 primary path|type|add path|parameters|description|result
 ---------|----|------|--------|---------|----------
-session|GET|||get current user|AppUser
+session|GET|||get current user|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
 session|GET|avatar||get avatar of current user|Stream
-session|PUT||AppUser|update current user(deactivate)|AppUser
-session|POST||AppUser|authentication and create session|AppUser
+session|PUT||AppUser|update current user(deactivate)|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
+session|POST||AppUser|authentication and create session|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
 session|DELETE|||destroy current session|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 session|PUT|lang|form data|change lang|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: session|GET|captions|form data|get application captions|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
@@ -19,10 +19,10 @@ file|POST|upload|form data|upload file into server|[Outcome](https://github.com/
 :soon: applications|PUT|{id}|Application|update an application|[Application](https://github.com/flabser/2next/wiki/Application-object)
 :soon: applications|POST||Application|compose an application|[Application](https://github.com/flabser/2next/wiki/Application-object)
 :soon: applications|DELETE|||delete an application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
-:soon: users|GET|||get available users list|List\<AppUser\>
-:soon: users|GET|{id}||get a user|AppUser
-:soon: users|PUT|{id}|AppUser|update a user|AppUser
-:soon: users|POST||AppUser|compose a user|AppUser
+:soon: users|GET|||get available users list|List\<[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)\>
+:soon: users|GET|{id}||get a user|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
+:soon: users|PUT|{id}|AppUser|update a user|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
+:soon: users|POST||AppUser|compose a user|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
 :soon: users|DELETE|{id}||delete a user|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 :soon: invitations|GET|||get available invitations list|List\<Invitation\>
 :soon: invitations|GET|{id}||get a invitation|Invitation
