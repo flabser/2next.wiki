@@ -5,6 +5,7 @@ session|GET|avatar||get avatar of current user|Stream
 session|PUT||[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)|update current user(deactivate)|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
 session|POST||[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)|authentication and create session|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
 session|DELETE|||destroy current session|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
+session|GET|users||get users who are member of current application|List\<[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)\>
 session|PUT|lang|form data|change lang|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 session|GET|captions||get all captions of the current application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
 session|GET|captions|{keyword}|get caption of the current application by keyword|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
@@ -20,7 +21,7 @@ file|POST|upload|form data|upload file into server|[Outcome](https://github.com/
 :soon: applications|PUT|{id}|Application|update an application|[Application](https://github.com/flabser/2next/wiki/Application-object)
 :soon: applications|POST||Application|compose an application|[Application](https://github.com/flabser/2next/wiki/Application-object)
 :soon: applications|DELETE|||delete an application|[Outcome](https://github.com/flabser/2next/wiki/Outcome-object)
-:soon: users|GET|||get available users list|List\<[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)\>
+:soon: users|GET|||get users list|List\<[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)\>
 :soon: users|GET|{id}||get a user|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
 :soon: users|PUT|{id}|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)|update a user|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
 :soon: users|POST||[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)|compose a user|[AppUser](https://github.com/flabser/2next/wiki/AppUser-object)
